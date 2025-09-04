@@ -1,0 +1,25 @@
+.testimonials {
+  .testimo {
+    flex-flow: row nowrap;
+    gap: unset;
+    .headingtest {
+      h1 {
+        width: 50%;
+      }
+      p {
+        width: 50%;
+      }
+    }
+    .besttest {
+      gap: 30px;
+      h1 {
+        width: 100%;
+      }
+      .allow {
+        .profile {
+          width: 50%;
+        }
+      }
+    }
+  }
+}

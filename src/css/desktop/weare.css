@@ -1,0 +1,11 @@
+.wecontainer {
+  .weare {
+    .textwe {
+      .gi {
+        flex-flow: row nowrap;
+        padding: 30px 0px;
+        box-sizing: border-box;
+      }
+    }
+  }
+}

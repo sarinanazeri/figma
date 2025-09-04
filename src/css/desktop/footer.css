@@ -1,0 +1,32 @@
+footer {
+  .top {
+    flex-flow: row nowrap;
+    padding-bottom: unset;
+    .fin {
+      width: 50%;
+      .finlogo {
+        p {
+          width: 50%;
+        }
+      }
+      .aboutlogo {
+        width: 80%;
+      }
+    }
+    .talk {
+      width: 50%;
+      p {
+        width: 55%;
+      }
+    }
+  }
+  .down {
+    .footerlink {
+      flex-flow: row nowrap;
+      gap: unset;
+      ul {
+        gap: 30px;
+      }
+    }
+  }
+}

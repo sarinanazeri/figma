@@ -1,0 +1,12 @@
+.ourteamcontain {
+  .ourteam {
+    .cardteam {
+      grid-template-columns: repeat(4, 1fr);
+      .hover {
+        .himg {
+          width: 60%;
+        }
+      }
+    }
+  }
+}

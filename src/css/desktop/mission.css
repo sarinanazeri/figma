@@ -1,0 +1,23 @@
+.missioncontainer {
+  .mission {
+    .ourmission {
+      grid-template-columns: 60% 40%;
+      gap: unset;
+      .textmission {
+        p {
+          width: 70%;
+        }
+      }
+    }
+    .ourvision {
+      grid-template-columns: 40% 60%;
+      gap: unset;
+      .textmission {
+        transform: translateX(20%);
+        p {
+          width: 70%;
+        }
+      }
+    }
+  }
+}

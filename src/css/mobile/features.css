@@ -1,0 +1,81 @@
+.featurescontainer {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 46px 16px;
+  box-sizing: border-box;
+  background-color: var(--bgcolorn2);
+  .features {
+    width: 80%;
+    display: flex;
+    flex-flow: column nowrap;
+    gap: 40px;
+    .textfeatures {
+      width: 100%;
+      display: flex;
+      flex-flow: column nowrap;
+      justify-content: space-between;
+      align-items: center;
+      .f {
+        font-family: Poppins;
+        font-weight: 500;
+        font-size: 16px;
+        line-height: 28px;
+        letter-spacing: 0%;
+        text-align: center;
+        color: #282938;
+      }
+      .d {
+        width: 90%;
+        font-family: Poppins;
+        font-weight: 600;
+        font-size: 48px;
+        line-height: 60px;
+        letter-spacing: 0%;
+        text-align: center;
+      }
+    }
+    .cardfeatures {
+      width: 100%;
+      display: grid;
+      grid-template-columns: repeat(1, 1fr);
+      grid-template-rows: repeat(6, 1fr);
+      gap: 20px;
+      .user {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        padding: 25px 10px;
+        box-sizing: border-box;
+        background-color: white;
+        .support {
+            width: 70%;
+            display: flex;
+            flex-flow: column nowrap;
+            align-items: start;
+            justify-content: space-between;
+            gap: 15px;
+          h1 {
+            font-family: Poppins;
+            font-weight: 400;
+            font-size: 24px;
+            line-height: 36px;
+            letter-spacing: 0%;
+            color: #282938;
+          }
+          p {
+            width: 100%;
+            font-family: Poppins;
+            font-weight: 400;
+            font-size: 16px;
+            line-height: 28px;
+            letter-spacing: 0%;
+            color: #282938;
+            opacity: 0.7;
+          }
+        }
+      }
+    }
+  }
+}

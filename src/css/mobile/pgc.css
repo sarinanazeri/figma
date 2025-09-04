@@ -1,0 +1,147 @@
+.pgcontainer {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 10px 16px 20px 16px;
+  box-sizing: border-box;
+  .pgc {
+    width: 80%;
+    display: grid;
+    grid-template-columns: repeat(1, 1fr);
+    gap: 25px;
+    .cardpgc {
+      background-color: var(--bgcolorn2);
+      display: flex;
+      flex-flow: column nowrap;
+      justify-content: space-evenly;
+      align-items: start;
+      gap: 40px;
+      padding: 45px 10px 30px 35px;
+      box-sizing: border-box;
+      border-radius: 12px;
+      &.darkblue {
+        background-color: #1c1e53;
+      }
+      .textpgc {
+        display: flex;
+        flex-flow: column nowrap;
+        gap: 25px;
+        &.dark{
+            .dollar{
+                h1{
+                    color: white;
+                }
+                a{
+                    color: #FCD980;
+                }
+            }
+            .landing{
+                h1 , p{
+                    color: white;
+                }
+            }
+        }
+        .dollar {
+          display: flex;
+          flex-flow: row nowrap;
+          gap: 15px;
+          h1 {
+            font-family: Poppins;
+            font-weight: 600;
+            font-size: 38px;
+            color: #282938;
+            line-height: 56px;
+            letter-spacing: 0%;
+          }
+          a {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            font-family: Poppins;
+            font-weight: 400;
+            font-size: 16px;
+            color: #2405f2;
+            line-height: 28px;
+            letter-spacing: 0%;
+            text-decoration: none;
+          }
+        }
+        .landing {
+          display: flex;
+          flex-flow: column nowrap;
+          gap: 5px;
+          h1 {
+            font-family: Poppins;
+            font-weight: 400;
+            font-size: 24px;
+            color: #282938;
+            line-height: 36px;
+            letter-spacing: 0%;
+          }
+          p {
+            width: 70%;
+            font-family: Poppins;
+            font-weight: 400;
+            font-size: 16px;
+            color: #282938;
+            line-height: 28px;
+            letter-spacing: 0%;
+            opacity: 0.7;
+          }
+        }
+      }
+      .alllimited {
+        display: flex;
+        flex-flow: column nowrap;
+        gap: 10px;
+        &.dark{
+            .textlimited{
+                h1{
+                    color: white;
+                }
+            }
+        }
+        .textlimited {
+          display: flex;
+          flex-flow: row nowrap;
+          gap: 8px;
+          &.hashtag {
+            h1 {
+              opacity: 0.7;
+            }
+          }
+          h1 {
+            font-family: Poppins;
+            font-weight: 400;
+            font-size: 16px;
+            color: #282938;
+            line-height: 28px;
+            letter-spacing: 0%;
+          }
+        }
+      }
+      .btnget {
+        all: unset;
+        display: block;
+        width: fit-content;
+        font-family: Manrope;
+        font-weight: 600;
+        font-size: 18px;
+        color: #f4f6fc;
+        line-height: 32px;
+        letter-spacing: 0%;
+        background-color: #282938;
+        border-radius: 40px;
+        padding: 13px 60px;
+        box-sizing: border-box;
+        text-transform: capitalize;
+        margin-left: 55px;
+        &.yellow {
+          background-color: #fcd980;
+          color: #282938;
+        }
+      }
+    }
+  }
+}

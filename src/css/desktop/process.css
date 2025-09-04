@@ -1,0 +1,15 @@
+.processcontainer {
+  .process {
+    .cardprocess {
+      grid-template-columns: repeat(4, 1fr);
+      gap: 10px;
+      .planingc {
+        .textcircle {
+          p {
+            width: 80%;
+          }
+        }
+      }
+    }
+  }
+}

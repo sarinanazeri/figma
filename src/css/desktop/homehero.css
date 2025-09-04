@@ -1,0 +1,18 @@
+.homecontainer {
+  .homehero {
+    flex-flow: row nowrap;
+    gap: unset;
+    .topic {
+      width: 60%;
+      .title {
+        width: 70%;
+      }
+      .description {
+        width: 65%;
+      }
+    }
+    .illustration {
+      width: 50%;
+    }
+  }
+}

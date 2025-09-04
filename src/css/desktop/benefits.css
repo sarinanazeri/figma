@@ -1,0 +1,28 @@
+.benefitscontainer {
+  .benefits {
+    .textbenefit {
+      h1 {
+        width: 45%;
+      }
+    }
+    .cardbenefit {
+      grid-template-columns: repeat(3, 1fr);
+      .friendly {
+        p {
+          width: 85%;
+        }
+      }
+    }
+    .logobenefit {
+      flex-flow: row nowrap;
+      align-items: center;
+      .n1l {
+        width: 20%;
+      }
+      .n2l {
+        width: 80%;
+        gap: 35px;
+      }
+    }
+  }
+}

@@ -1,0 +1,67 @@
+.processcontainer {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 48px 16px;
+  box-sizing: border-box;
+  .process {
+    width: 80%;
+    display: flex;
+    flex-flow: column nowrap;
+    justify-content: space-between;
+    gap: 25px;
+    .followprocess {
+      font-family: Poppins;
+      font-weight: 600;
+      font-size: 46px;
+      line-height: 64px;
+      letter-spacing: 0%;
+      color: #282938;
+      text-align: center;
+    }
+    .cardprocess {
+      width: 100%;
+      display: grid;
+      grid-template-columns: repeat(1, 1fr);
+      gap: 18px;
+      .planingc {
+        display: flex;
+        flex-flow: column nowrap;
+        gap: 15px;
+        .circleandline {
+          width: 100%;
+          display: flex;
+          flex-flow: row nowrap;
+          gap: 15px;
+          justify-content: start;
+          align-items: center;
+        }
+        .textcircle {
+          width: 100%;
+          display: flex;
+          flex-flow: column nowrap;
+          gap: 7px;
+          h1 {
+            font-family: Poppins;
+            font-weight: 500;
+            font-size: 24px;
+            color: #282938;
+            line-height: 36px;
+            letter-spacing: 0%;
+          }
+          p {
+            width: 60%;
+            font-family: Poppins;
+            font-weight: 400;
+            font-size: 16px;
+            color: #282938;
+            line-height: 28px;
+            letter-spacing: 0%;
+            opacity: 0.7;
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,19 @@
+.contactform {
+  .cnform {
+    flex-flow: row nowrap;
+    .convert {
+      width: 50%;
+      .building {
+        .coverb {
+          width: 80%;
+          height: 80%;
+          display: flex;
+          gap: 20px;
+        }
+      }
+    }
+    .send {
+      width: 50%;
+    }
+  }
+}

@@ -1,0 +1,15 @@
+.faqcontainer {
+  .faq {
+    flex-flow: row nowrap;
+    gap: unset;
+    .faqheading {
+      width: 50%;
+      h1 {
+        width: 45%;
+      }
+    }
+    .question {
+      width: 50%;
+    }
+  }
+}

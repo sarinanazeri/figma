@@ -1,0 +1,13 @@
+.featurescontainer {
+  .features {
+    .textfeatures {
+      .d {
+        width: 40%;
+      }
+    }
+    .cardfeatures {
+      grid-template-columns: repeat(3, 1fr);
+      grid-template-rows: repeat(2, 1fr);
+    }
+  }
+}

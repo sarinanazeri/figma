@@ -1,0 +1,14 @@
+* {
+  margin: 0;
+  padding: 0;
+}
+div#app {
+  width: 100%;
+}
+
+:root {
+  --bgcolor: #1c1e53;
+}
+:root{
+    --bgcolorn2:#F4F6FC;
+}

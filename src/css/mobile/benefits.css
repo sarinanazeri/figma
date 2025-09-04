@@ -1,0 +1,101 @@
+.benefitscontainer {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 48px 16px;
+  box-sizing: border-box;
+  background-color: white;
+  .benefits {
+    width: 80%;
+    display: flex;
+    flex-flow: column nowrap;
+    gap: 25px;
+    .textbenefit {
+      width: 100%;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      h1 {
+        width: 100%;
+        font-family: Poppins;
+        font-weight: 600;
+        font-size: 48px;
+        color: #282938;
+        line-height: 64px;
+        letter-spacing: 0%;
+        text-align: center;
+      }
+    }
+    .cardbenefit {
+      width: 100%;
+      display: grid;
+      grid-template-columns: repeat(1, 1fr);
+      gap: 15px;
+      .friendly {
+        background-color: var(--bgcolorn2);
+        display: flex;
+        flex-flow: column nowrap;
+        justify-content: space-between;
+        align-items: start;
+        gap: 13px;
+        padding: 20px 35px;
+        box-sizing: border-box;
+        h1 {
+          font-family: Poppins;
+          font-weight: 400;
+          font-size: 24px;
+          color: #282938;
+          line-height: 36px;
+          letter-spacing: 0%;
+        }
+        p {
+          width: 100%;
+          font-family: Poppins;
+          font-weight: 400;
+          font-size: 16px;
+          color: #282938;
+          line-height: 28px;
+          letter-spacing: 0%;
+        }
+      }
+    }
+    .logobenefit {
+      width: 100%;
+      display: flex;
+      flex-flow: column nowrap;
+      justify-content: space-between;
+      align-items: start;
+      gap: 20px;
+      .n1l {
+        width: 100%;
+        display: flex;
+        flex-flow: column nowrap;
+        h1 {
+          font-family: Poppins;
+          font-weight: 600;
+          font-size: 38px;
+          color: #282938;
+          line-height: 56px;
+          letter-spacing: 0%;
+        }
+        h3 {
+          font-family: Poppins;
+          font-weight: 400;
+          font-size: 16px;
+          color: #282938;
+          line-height: 28px;
+          letter-spacing: 0%;
+          opacity: 0.7;
+        }
+      }
+      .n2l {
+        width: 100%;
+        display: flex;
+        flex-flow: row nowrap;
+        justify-content: center;
+        gap: 12px;
+      }
+    }
+  }
+}

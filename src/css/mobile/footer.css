@@ -1,0 +1,139 @@
+footer {
+  width: 100%;
+  display: flex;
+  flex-flow: column nowrap;
+  justify-content: center;
+  align-items: center;
+  padding: 48px 0px px 0px;
+  box-sizing: border-box;
+  background-color: var(--bgcolor);
+  .top {
+    width: 80%;
+    display: flex;
+    flex-flow: column nowrap;
+    justify-content: center;
+    align-items: start;
+    gap: 20px;
+    padding: 40px 10px;
+    box-sizing: border-box;
+    .fin {
+      width: 100%;
+      display: flex;
+      flex-flow: column nowrap;
+      gap: 60px;
+      .finlogo {
+        width: 100%;
+        display: flex;
+        flex-flow: column nowrap;
+        gap: 15px;
+        p {
+          width: 75%;
+          font-family: Poppins;
+          font-weight: 500;
+          font-size: 16px;
+          color: #ffffff;
+          line-height: 28px;
+          letter-spacing: 0%;
+          opacity: 0.8;
+        }
+      }
+      .aboutlogo {
+        width: 100%;
+        display: flex;
+        flex-flow: row nowrap;
+        justify-content: start;
+        gap: 30px;
+        background-color: #fcd980;
+        padding: 18px 35px;
+        box-sizing: border-box;
+        .emailme,
+        .callus {
+          h1 {
+            font-family: Poppins;
+            font-weight: 500;
+            font-size: 18px;
+            line-height: 32px;
+            letter-spacing: 0%;
+            color: #282938;
+          }
+          h3 {
+            font-family: Poppins;
+            font-weight: 400;
+            font-size: 16px;
+            line-height: 28px;
+            letter-spacing: 0%;
+            color: #282938;
+            opacity: 0.8;
+          }
+        }
+      }
+    }
+    .talk {
+      width: 100%;
+      display: flex;
+      flex-flow: column nowrap;
+      gap: 20px;
+      h1 {
+        font-family: Poppins;
+        font-weight: 600;
+        font-size: 46px;
+        color: #ffffff;
+        line-height: 64px;
+        letter-spacing: 0%;
+      }
+      p {
+        width: 80%;
+        font-family: Poppins;
+        font-weight: 400;
+        font-size: 16px;
+        line-height: 28px;
+        letter-spacing: 0%;
+        color: #f4f6fc;
+        opacity: 0.8;
+      }
+    }
+  }
+  .down {
+    width: 100%;
+    background-color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    .footerlink {
+      width: 80%;
+      display: flex;
+      flex-flow: column nowrap;
+      justify-content: space-between;
+      align-items: center;
+      padding: 20px 0px;
+      box-sizing: border-box;
+      gap: 20px;
+      h1 {
+        font-family: Poppins;
+        font-weight: 500;
+        font-size: 16px;
+        line-height: 28px;
+        letter-spacing: 0%;
+        color: #282938;
+      }
+      ul {
+        display: flex;
+        flex-flow: row nowrap;
+        gap: 20px;
+        list-style: none;
+        li {
+          width: fit-content;
+          a {
+            font-family: Poppins;
+            font-weight: 500;
+            font-size: 16px;
+            line-height: 28px;
+            letter-spacing: 0%;
+            text-decoration: none;
+            color: #282938;
+          }
+        }
+      }
+    }
+  }
+}

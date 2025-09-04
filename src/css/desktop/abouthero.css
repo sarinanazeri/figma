@@ -1,0 +1,21 @@
+.aboutherocontain {
+  .abouthero {
+    flex-flow: row nowrap;
+    gap: unset;
+    .textabouth {
+      width: 60%;
+      h1 {
+        width: 80%;
+      }
+      p {
+        width: 60%;
+      }
+    }
+    .imageabouth {
+      width: 50%;
+      img {
+        width: 90%;
+      }
+    }
+  }
+}

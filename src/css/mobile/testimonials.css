@@ -1,0 +1,96 @@
+.testimonials {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 48px 16px;
+  box-sizing: border-box;
+  background-color: var(--bgcolorn2);
+  .testimo {
+    width: 80%;
+    display: flex;
+    flex-flow: column nowrap;
+    justify-content: space-between;
+    align-items: start;
+    gap: 20px;
+    .headingtest {
+      width: 100%;
+      display: flex;
+      flex-flow: column nowrap;
+      gap: 20px;
+      h1 {
+        width: 90%;
+        font-family: Poppins;
+        font-weight: 600;
+        font-size: 38px;
+        line-height: 54px;
+        letter-spacing: 0%;
+        color: #282938;
+      }
+      p {
+        width: 80%;
+        font-family: Poppins;
+        font-weight: 400;
+        font-size: 16px;
+        line-height: 28px;
+        letter-spacing: 0%;
+        color: #282938;
+        opacity: 0.7;
+      }
+    }
+    .besttest {
+      width: 100%;
+      display: flex;
+      flex-flow: column nowrap;
+      gap: 35px;
+      h1 {
+        width: 90%;
+        font-family: Poppins;
+        font-weight: 500;
+        font-size: 32px;
+        line-height: 48px;
+        letter-spacing: 0%;
+        color: #282938;
+      }
+      .allow {
+        width: 100%;
+        display: flex;
+        flex-flow: row nowrap;
+        justify-content: space-between;
+        align-items: end;
+        .profile {
+          width: 60%;
+          display: flex;
+          flex-flow: row nowrap;
+          gap: 10px;
+          .imageprofile {
+            width: 15%;
+            img {
+              width: 100%;
+              object-fit: cover;
+            }
+          }
+          .textprofile {
+            h1 {
+              width: 100%;
+              font-family: Poppins;
+              font-weight: 400;
+              font-size: 18px;
+              line-height: 32px;
+              letter-spacing: 0%;
+              color: #282938;
+            }
+            h2 {
+              color: #282938;
+              font-family: Poppins;
+              font-weight: 400;
+              font-size: 12px;
+              line-height: 28px;
+              letter-spacing: 0%;
+            }
+          }
+        }
+      }
+    }
+  }
+}
